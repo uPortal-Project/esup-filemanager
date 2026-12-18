@@ -7,7 +7,7 @@ import org.springframework.boot.web.servlet.support.SpringBootServletInitializer
 import org.springframework.context.annotation.ImportResource;
 
 @SpringBootApplication(scanBasePackages = "org.esupportail.filemanager")
-@ImportResource({"/applicationContext.xml", "/drives.xml"})
+@ImportResource({"classpath:/applicationContext.xml", "classpath:/drives.xml"})
 public class EsupFileManagerApplication extends SpringBootServletInitializer {
 
     @Override
